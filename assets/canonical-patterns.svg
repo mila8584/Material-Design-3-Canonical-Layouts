@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="canonical-title canonical-desc">
+  <title id="canonical-title">Material Design 3 Canonical Layouts: List-Detail, Feed, and Supporting Pane</title>
+  <desc id="canonical-desc">Three-column comparison of Material Design 3 canonical layouts showing how List-Detail, Feed, and Supporting Pane adapt from Compact single-pane to Expanded multi-pane screens.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: "Google Sans", Roboto, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+      .font-mono { font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #1D1B20; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #49454F; }
+      .card-title { font-size: 15px; font-weight: 700; fill: #1D1B20; }
+      .card-sub { font-size: 11.5px; font-weight: 500; fill: #6750A4; }
+      .label { font-size: 11px; font-weight: 600; fill: #1D1B20; }
+      .muted { font-size: 11px; font-weight: 400; fill: #49454F; }
+      .tiny { font-size: 9.5px; font-weight: 600; fill: #49454F; }
+      .chip { font-size: 10.5px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="960" height="540" rx="20" fill="#F7F2FA"/>
+
+  <!-- Header -->
+  <text x="36" y="42" class="font-sans title">三大經典自適應版面（M3 Canonical Layouts）</text>
+  <text x="36" y="64" class="font-sans subtitle">依資訊關係選擇正確骨架：父子清單選 List-Detail、卡片探索選 Feed、輔助上下文選 Supporting Pane</text>
+
+  <!-- ==================== COLUMN 1: LIST-DETAIL ==================== -->
+  <rect x="36" y="84" width="284" height="378" rx="18" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="52" y="100" width="84" height="22" rx="11" fill="#EADDFF"/>
+  <text x="94" y="115" text-anchor="middle" class="font-sans chip" fill="#21005D">父子清單關係</text>
+  <text x="52" y="144" class="font-sans card-title">1. List-Detail（清單－詳情）</text>
+  <text x="52" y="162" class="font-sans muted">信箱收件匣、聊天清單、檔案總管、設定</text>
+
+  <!-- Compact mockup -->
+  <text x="52" y="186" class="font-sans tiny">Compact（&lt;600dp）：1 窗格切換</text>
+  <rect x="52" y="194" width="66" height="96" rx="10" fill="#F3EDF7" stroke="#79747E" stroke-width="1.3"/>
+  <rect x="58" y="204" width="54" height="12" rx="4" fill="#EADDFF"/>
+  <rect x="58" y="220" width="54" height="12" rx="4" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="58" y="236" width="54" height="12" rx="4" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="58" y="252" width="54" height="12" rx="4" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="58" y="274" width="54" height="10" rx="4" fill="#E8DEF8"/>
+
+  <!-- Arrow -->
+  <path d="M 124 242 L 138 242 M 134 238 L 138 242 L 134 246" fill="none" stroke="#6750A4" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Expanded mockup -->
+  <text x="144" y="186" class="font-sans tiny" style="fill:#6750A4">Expanded+（840dp+）：2 窗格並排</text>
+  <rect x="144" y="194" width="160" height="96" rx="10" fill="#F3EDF7" stroke="#6750A4" stroke-width="1.6"/>
+  <!-- Rail -->
+  <rect x="150" y="200" width="16" height="84" rx="5" fill="#E8DEF8"/>
+  <circle cx="158" cy="214" r="3" fill="#6750A4"/>
+  <circle cx="158" cy="228" r="3" fill="#79747E"/>
+  <circle cx="158" cy="242" r="3" fill="#79747E"/>
+  <!-- List pane -->
+  <rect x="171" y="200" width="48" height="84" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="175" y="206" width="40" height="12" rx="4" fill="#6750A4" fill-opacity="0.18"/>
+  <rect x="175" y="222" width="40" height="10" rx="3" fill="#E6E0E9"/>
+  <rect x="175" y="236" width="40" height="10" rx="3" fill="#E6E0E9"/>
+  <rect x="175" y="250" width="40" height="10" rx="3" fill="#E6E0E9"/>
+  <!-- Detail pane -->
+  <rect x="225" y="200" width="73" height="84" rx="6" fill="#FFFFFF" stroke="#6750A4" stroke-opacity="0.5"/>
+  <rect x="232" y="208" width="42" height="8" rx="4" fill="#1D1B20" opacity="0.75"/>
+  <rect x="232" y="222" width="58" height="6" rx="3" fill="#79747E" opacity="0.45"/>
+  <rect x="232" y="233" width="52" height="6" rx="3" fill="#79747E" opacity="0.35"/>
+  <rect x="232" y="248" width="58" height="28" rx="6" fill="#EADDFF" opacity="0.7"/>
+
+  <!-- Key Specs -->
+  <line x1="52" y1="308" x2="304" y2="308" stroke="#E6E0E9"/>
+  <text x="52" y="330" class="font-sans label">關鍵規範</text>
+  <text x="52" y="350" class="font-sans muted">• List 固定 360dp / 412dp 或 50/50 彈性</text>
+  <text x="52" y="369" class="font-sans muted">• 縮回單窗格時保留 Detail 狀態不重置</text>
+  <text x="52" y="388" class="font-sans muted">• 雙窗格並排時須標示 List 選取中狀態</text>
+  <text x="52" y="407" class="font-sans muted">• Large+ 可選配第 3 窗格（Extra Pane）</text>
+  <rect x="52" y="424" width="252" height="24" rx="8" fill="#F3EDF7"/>
+  <text x="178" y="440" text-anchor="middle" class="font-mono tiny" style="fill:#6750A4">NavigableListDetailPaneScaffold</text>
+
+  <!-- ==================== COLUMN 2: FEED ==================== -->
+  <rect x="338" y="84" width="284" height="378" rx="18" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="354" y="100" width="84" height="22" rx="11" fill="#D3E3FD"/>
+  <text x="396" y="115" text-anchor="middle" class="font-sans chip" fill="#041E49">探索與瀏覽</text>
+  <text x="354" y="144" class="font-sans card-title">2. Feed（動態牆／格狀瀏覽）</text>
+  <text x="354" y="162" class="font-sans muted">新聞流、相簿、社群動態、電商商品牆</text>
+
+  <!-- Compact mockup -->
+  <text x="354" y="186" class="font-sans tiny">Compact（&lt;600dp）：單欄堆疊</text>
+  <rect x="354" y="194" width="66" height="96" rx="10" fill="#F3EDF7" stroke="#79747E" stroke-width="1.3"/>
+  <rect x="360" y="202" width="54" height="24" rx="5" fill="#D3E3FD"/>
+  <rect x="360" y="230" width="54" height="18" rx="5" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="360" y="252" width="54" height="18" rx="5" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="360" y="274" width="54" height="10" rx="4" fill="#E8DEF8"/>
+
+  <!-- Arrow -->
+  <path d="M 426 242 L 440 242 M 436 238 L 440 242 L 436 246" fill="none" stroke="#0B57D0" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Expanded mockup -->
+  <text x="446" y="186" class="font-sans tiny" style="fill:#0B57D0">Medium+（600dp+）：多欄彈性格線</text>
+  <rect x="446" y="194" width="160" height="96" rx="10" fill="#F3EDF7" stroke="#0B57D0" stroke-width="1.6"/>
+  <!-- Rail -->
+  <rect x="452" y="200" width="16" height="84" rx="5" fill="#E8DEF8"/>
+  <circle cx="460" cy="214" r="3" fill="#0B57D0"/>
+  <circle cx="460" cy="228" r="3" fill="#79747E"/>
+  <circle cx="460" cy="242" r="3" fill="#79747E"/>
+  <!-- Featured spanning card + grid cards -->
+  <rect x="474" y="200" width="80" height="38" rx="6" fill="#D3E3FD" stroke="#0B57D0" stroke-opacity="0.4"/>
+  <rect x="559" y="200" width="41" height="38" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="474" y="244" width="38" height="40" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="517" y="244" width="38" height="40" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="560" y="244" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+
+  <!-- Key Specs -->
+  <line x1="354" y1="308" x2="606" y2="308" stroke="#E6E0E9"/>
+  <text x="354" y="330" class="font-sans label">關鍵規範</text>
+  <text x="354" y="350" class="font-sans muted">• 依可用寬度由 1 欄自動擴展至 2–4+ 欄</text>
+  <text x="354" y="369" class="font-sans muted">• 重點頭條卡片可跨欄（Span）建立層級</text>
+  <text x="354" y="388" class="font-sans muted">• 寬螢幕增欄或設上限，避免單卡過度拉寬</text>
+  <text x="354" y="407" class="font-sans muted">• 同類卡片以區塊標題（Section）分組</text>
+  <rect x="354" y="424" width="252" height="24" rx="8" fill="#EDF2FA"/>
+  <text x="480" y="440" text-anchor="middle" class="font-mono tiny" style="fill:#0B57D0">LazyVerticalGrid / GridItemSpan</text>
+
+  <!-- ==================== COLUMN 3: SUPPORTING PANE ==================== -->
+  <rect x="640" y="84" width="284" height="378" rx="18" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="656" y="100" width="96" height="22" rx="11" fill="#FFD8E4"/>
+  <text x="704" y="115" text-anchor="middle" class="font-sans chip" fill="#31111D">主作業＋上下文</text>
+  <text x="656" y="144" class="font-sans card-title">3. Supporting Pane（輔助面板）</text>
+  <text x="656" y="162" class="font-sans muted">文件＋留言/大綱、影音＋待播、畫布＋屬性</text>
+
+  <!-- Compact mockup -->
+  <text x="656" y="186" class="font-sans tiny">Compact/Med：置於下方 / Sheet</text>
+  <rect x="656" y="194" width="66" height="96" rx="10" fill="#F3EDF7" stroke="#79747E" stroke-width="1.3"/>
+  <rect x="662" y="200" width="54" height="50" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="668" y="208" width="32" height="6" rx="3" fill="#1D1B20" opacity="0.7"/>
+  <rect x="668" y="220" width="42" height="22" rx="4" fill="#F3EDF7"/>
+  <!-- Bottom sheet -->
+  <rect x="660" y="254" width="58" height="32" rx="8" fill="#FFD8E4" stroke="#7D5260" stroke-opacity="0.5"/>
+  <rect x="681" y="259" width="16" height="3" rx="1.5" fill="#7D5260" opacity="0.7"/>
+
+  <!-- Arrow -->
+  <path d="M 728 242 L 742 242 M 738 238 L 742 242 L 738 246" fill="none" stroke="#7D5260" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Expanded mockup -->
+  <text x="748" y="186" class="font-sans tiny" style="fill:#7D5260">Expanded+：彈性主區＋固定側欄</text>
+  <rect x="748" y="194" width="160" height="96" rx="10" fill="#F3EDF7" stroke="#7D5260" stroke-width="1.6"/>
+  <!-- Rail -->
+  <rect x="754" y="200" width="16" height="84" rx="5" fill="#E8DEF8"/>
+  <circle cx="762" cy="214" r="3" fill="#7D5260"/>
+  <circle cx="762" cy="228" r="3" fill="#79747E"/>
+  <!-- Focus pane (dominant) -->
+  <rect x="775" y="200" width="79" height="84" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="782" y="208" width="46" height="8" rx="4" fill="#1D1B20" opacity="0.75"/>
+  <rect x="782" y="222" width="65" height="52" rx="6" fill="#F7F2FA"/>
+  <!-- Supporting pane (fixed 360dp) -->
+  <rect x="860" y="200" width="42" height="84" rx="6" fill="#FFD8E4" stroke="#7D5260" stroke-opacity="0.55"/>
+  <rect x="866" y="210" width="30" height="6" rx="3" fill="#7D5260" opacity="0.75"/>
+  <rect x="866" y="222" width="30" height="16" rx="4" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="866" y="242" width="30" height="16" rx="4" fill="#FFFFFF" opacity="0.85"/>
+
+  <!-- Key Specs -->
+  <line x1="656" y1="308" x2="908" y2="308" stroke="#E6E0E9"/>
+  <text x="656" y="330" class="font-sans label">關鍵規範</text>
+  <text x="656" y="350" class="font-sans muted">• 輔助內容僅在搭配主畫面時才有意義</text>
+  <text x="656" y="369" class="font-sans muted">• 主窗格維持空間主導，支援收合輔助區</text>
+  <text x="656" y="388" class="font-sans muted">• Expanded 固定 360dp / Large+ 412dp</text>
+  <text x="656" y="407" class="font-sans muted">• 小螢幕常用 Bottom Sheet 避免干擾主作業</text>
+  <rect x="656" y="424" width="252" height="24" rx="8" fill="#FBF0F4"/>
+  <text x="782" y="440" text-anchor="middle" class="font-mono tiny" style="fill:#7D5260">NavigableSupportingPaneScaffold</text>
+
+  <!-- Bottom Decision Tie-Breaker Banner -->
+  <rect x="36" y="472" width="888" height="52" rx="12" fill="#EADDFF" stroke="#6750A4" stroke-opacity="0.35"/>
+  <text x="54" y="494" class="font-sans label" style="fill:#21005D">選型判斷準則（Decision Tie-breaker）：</text>
+  <text x="278" y="494" class="font-sans muted" style="fill:#21005D">若次窗格呈現「從同級清單點選出的單筆項目」→ 選 List-Detail；</text>
+  <text x="278" y="513" class="font-sans muted" style="fill:#21005D">若次窗格用來「註解、篩選或輔助單一主工作區」→ 選 Supporting Pane。</text>
+</svg>

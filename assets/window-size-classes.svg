@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="wsc-title wsc-desc">
+  <title id="wsc-title">Material Design 3 Window Size Classes and Adaptive Navigation</title>
+  <desc id="wsc-desc">Diagram of the five Material Design 3 width window size classes (Compact, Medium, Expanded, Large, Extra-large) with margins, pane counts, navigation transitions, plus the three height size classes.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: "Google Sans", Roboto, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+      .font-mono { font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #1D1B20; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #49454F; }
+      .col-title { font-size: 13.5px; font-weight: 700; fill: #1D1B20; }
+      .dp-badge { font-size: 11px; font-weight: 700; }
+      .label { font-size: 11px; font-weight: 600; fill: #1D1B20; }
+      .muted { font-size: 10.5px; font-weight: 400; fill: #49454F; }
+      .section-tag { font-size: 11px; font-weight: 700; fill: #6750A4; letter-spacing: 0.4px; }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="960" height="540" rx="20" fill="#F7F2FA"/>
+
+  <!-- Header -->
+  <text x="36" y="42" class="font-sans title">Window Size Classes 斷點 × 自適應導覽演進</text>
+  <text x="36" y="64" class="font-sans subtitle">依據可用視窗寬度（5 級）與高度（3 級）驅動導覽元件、邊距與窗格數切換，而非寫死裝置型號</text>
+
+  <!-- Width Section Label -->
+  <text x="36" y="92" class="font-sans section-tag">WIDTH BREAKPOINTS（寬度斷點）</text>
+
+  <!-- ==================== 5 WIDTH CARDS (each 168px wide, gap 12px => 5*168 + 4*12 = 888px, start x=36) ==================== -->
+
+  <!-- 1. Compact (<600dp) -->
+  <rect x="36" y="102" width="168" height="296" rx="16" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="48" y="114" width="76" height="22" rx="11" fill="#E6E0E9"/>
+  <text x="86" y="129" text-anchor="middle" class="font-mono dp-badge" fill="#1D1B20">&lt; 600dp</text>
+  <text x="48" y="156" class="font-sans col-title">Compact</text>
+  <text x="48" y="172" class="font-sans muted">直向手機、摺疊閉合</text>
+  <!-- Wireframe -->
+  <rect x="86" y="184" width="68" height="96" rx="10" fill="#F3EDF7" stroke="#79747E" stroke-width="1.4"/>
+  <rect x="93" y="192" width="54" height="66" rx="5" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="91" y="264" width="58" height="12" rx="4" fill="#6750A4"/>
+  <circle cx="104" cy="270" r="2.2" fill="#FFFFFF"/>
+  <circle cx="120" cy="270" r="2.2" fill="#EADDFF"/>
+  <circle cx="136" cy="270" r="2.2" fill="#EADDFF"/>
+  <!-- Specs -->
+  <line x1="48" y1="294" x2="192" y2="294" stroke="#E6E0E9"/>
+  <text x="48" y="313" class="font-sans label">導覽：Navigation Bar</text>
+  <text x="48" y="330" class="font-sans muted">底部 3–5 個主項目</text>
+  <text x="48" y="352" class="font-sans muted">窗格數：1 Pane</text>
+  <text x="48" y="370" class="font-sans muted">邊距：16dp</text>
+  <text x="48" y="388" class="font-sans muted">固定欄：—</text>
+
+  <!-- 2. Medium (600-839dp) -->
+  <rect x="216" y="102" width="168" height="296" rx="16" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="228" y="114" width="94" height="22" rx="11" fill="#E8DEF8"/>
+  <text x="275" y="129" text-anchor="middle" class="font-mono dp-badge" fill="#1D192B">600–839dp</text>
+  <text x="228" y="156" class="font-sans col-title">Medium</text>
+  <text x="228" y="172" class="font-sans muted">直向平板、展開摺疊機</text>
+  <!-- Wireframe -->
+  <rect x="252" y="184" width="96" height="96" rx="10" fill="#F3EDF7" stroke="#79747E" stroke-width="1.4"/>
+  <rect x="258" y="190" width="16" height="84" rx="5" fill="#6750A4"/>
+  <circle cx="266" cy="204" r="2.5" fill="#FFFFFF"/>
+  <circle cx="266" cy="218" r="2.5" fill="#EADDFF"/>
+  <circle cx="266" cy="232" r="2.5" fill="#EADDFF"/>
+  <rect x="279" y="190" width="63" height="84" rx="6" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <!-- Specs -->
+  <line x1="228" y1="294" x2="372" y2="294" stroke="#E6E0E9"/>
+  <text x="228" y="313" class="font-sans label">導覽：Navigation Rail</text>
+  <text x="228" y="330" class="font-sans muted">前導側欄 3–7 項＋FAB</text>
+  <text x="228" y="352" class="font-sans muted">窗格數：1（密集可 2）</text>
+  <text x="228" y="370" class="font-sans muted">邊距：24dp</text>
+  <text x="228" y="388" class="font-sans muted">固定欄：—</text>
+
+  <!-- 3. Expanded (840-1199dp) - Focal -->
+  <rect x="396" y="102" width="168" height="296" rx="16" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+  <rect x="408" y="114" width="102" height="22" rx="11" fill="#6750A4"/>
+  <text x="459" y="129" text-anchor="middle" class="font-mono dp-badge" fill="#FFFFFF">840–1199dp</text>
+  <text x="408" y="156" class="font-sans col-title" style="fill:#6750A4">Expanded</text>
+  <text x="408" y="172" class="font-sans muted">橫向平板、小型桌面</text>
+  <!-- Wireframe -->
+  <rect x="420" y="184" width="120" height="96" rx="10" fill="#F3EDF7" stroke="#6750A4" stroke-width="1.5"/>
+  <rect x="426" y="190" width="14" height="84" rx="4" fill="#6750A4"/>
+  <rect x="444" y="190" width="38" height="84" rx="5" fill="#EADDFF" stroke="#6750A4" stroke-opacity="0.5"/>
+  <rect x="488" y="190" width="46" height="84" rx="5" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <!-- Specs -->
+  <line x1="408" y1="294" x2="552" y2="294" stroke="#E6E0E9"/>
+  <text x="408" y="313" class="font-sans label" style="fill:#6750A4">導覽：Rail / Drawer</text>
+  <text x="408" y="330" class="font-sans muted">可展開側軌或抽屜</text>
+  <text x="408" y="352" class="font-sans label">窗格數：2 Panes</text>
+  <text x="408" y="370" class="font-sans muted">邊距 / 間距：24dp / 24dp</text>
+  <text x="408" y="388" class="font-sans label" style="fill:#6750A4">固定欄預設：360dp</text>
+
+  <!-- 4. Large (1200-1599dp) -->
+  <rect x="576" y="102" width="168" height="296" rx="16" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="588" y="114" width="110" height="22" rx="11" fill="#EADDFF"/>
+  <text x="643" y="129" text-anchor="middle" class="font-mono dp-badge" fill="#21005D">1200–1599dp</text>
+  <text x="588" y="156" class="font-sans col-title">Large</text>
+  <text x="588" y="172" class="font-sans muted">筆電、標準桌面視窗</text>
+  <!-- Wireframe -->
+  <rect x="594" y="184" width="132" height="96" rx="10" fill="#F3EDF7" stroke="#79747E" stroke-width="1.4"/>
+  <rect x="600" y="190" width="24" height="84" rx="4" fill="#6750A4"/>
+  <rect x="628" y="190" width="34" height="84" rx="5" fill="#EADDFF"/>
+  <rect x="666" y="190" width="32" height="84" rx="5" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="702" y="190" width="18" height="84" rx="5" fill="#FFD8E4"/>
+  <!-- Specs -->
+  <line x1="588" y1="294" x2="732" y2="294" stroke="#E6E0E9"/>
+  <text x="588" y="313" class="font-sans label">導覽：展開 Rail / 抽屜</text>
+  <text x="588" y="330" class="font-sans muted">常駐展開導覽標籤</text>
+  <text x="588" y="352" class="font-sans label">窗格數：2–3 Panes</text>
+  <text x="588" y="370" class="font-sans muted">邊距 / 間距：24dp / 24dp</text>
+  <text x="588" y="388" class="font-sans label">固定欄預設：412dp</text>
+
+  <!-- 5. Extra-large (>=1600dp) -->
+  <rect x="756" y="102" width="168" height="296" rx="16" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="768" y="114" width="90" height="22" rx="11" fill="#EADDFF"/>
+  <text x="813" y="129" text-anchor="middle" class="font-mono dp-badge" fill="#21005D">&gt;= 1600dp</text>
+  <text x="768" y="156" class="font-sans col-title">Extra-large</text>
+  <text x="768" y="172" class="font-sans muted">超寬螢幕、外接顯示器</text>
+  <!-- Wireframe -->
+  <rect x="770" y="184" width="140" height="96" rx="10" fill="#F3EDF7" stroke="#79747E" stroke-width="1.4"/>
+  <rect x="776" y="190" width="26" height="84" rx="4" fill="#6750A4"/>
+  <rect x="806" y="190" width="34" height="84" rx="5" fill="#EADDFF"/>
+  <rect x="844" y="190" width="38" height="84" rx="5" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="886" y="190" width="18" height="84" rx="5" fill="#FFD8E4"/>
+  <!-- Specs -->
+  <line x1="768" y1="294" x2="912" y2="294" stroke="#E6E0E9"/>
+  <text x="768" y="313" class="font-sans label">導覽：展開 Rail / 抽屜</text>
+  <text x="768" y="330" class="font-sans muted">保留充裕閱讀與留白</text>
+  <text x="768" y="352" class="font-sans label">窗格數：2–3 Panes</text>
+  <text x="768" y="370" class="font-sans muted">邊距 / 間距：24dp / 24dp</text>
+  <text x="768" y="388" class="font-sans label">固定欄預設：412dp</text>
+
+  <!-- ==================== HEIGHT BREAKPOINTS STRIP ==================== -->
+  <text x="36" y="424" class="font-sans section-tag">HEIGHT BREAKPOINTS（高度斷點：保護橫向手機與短視窗可視區）</text>
+
+  <!-- Height 1: Compact -->
+  <rect x="36" y="434" width="288" height="84" rx="14" fill="#FFFFFF" stroke="#7D5260" stroke-width="1.5"/>
+  <rect x="50" y="446" width="84" height="20" rx="10" fill="#FFD8E4"/>
+  <text x="92" y="460" text-anchor="middle" class="font-mono dp-badge" fill="#31111D">&lt; 480dp</text>
+  <text x="144" y="460" class="font-sans col-title" style="font-size:13px;fill:#7D5260">Compact Height</text>
+  <text x="50" y="484" class="font-sans muted">橫向手機、短分割視窗：精簡頂部列高度，</text>
+  <text x="50" y="502" class="font-sans muted">避免底部堆疊元件吃掉主要內容可視區。</text>
+
+  <!-- Height 2: Medium -->
+  <rect x="336" y="434" width="288" height="84" rx="14" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="350" y="446" width="96" height="20" rx="10" fill="#E8DEF8"/>
+  <text x="398" y="460" text-anchor="middle" class="font-mono dp-badge" fill="#1D192B">480–899dp</text>
+  <text x="456" y="460" class="font-sans col-title" style="font-size:13px">Medium Height</text>
+  <text x="350" y="484" class="font-sans muted">標準直向手機、小型平板與摺疊機基準高度，</text>
+  <text x="350" y="502" class="font-sans muted">採一般頂部／底部導覽列與標準間距。</text>
+
+  <!-- Height 3: Expanded -->
+  <rect x="636" y="434" width="288" height="84" rx="14" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="650" y="446" width="84" height="20" rx="10" fill="#EADDFF"/>
+  <text x="692" y="460" text-anchor="middle" class="font-mono dp-badge" fill="#21005D">&gt;= 900dp</text>
+  <text x="744" y="460" class="font-sans col-title" style="font-size:13px">Expanded Height</text>
+  <text x="650" y="484" class="font-sans muted">大型直向平板、展開摺疊機與桌面視窗，</text>
+  <text x="650" y="502" class="font-sans muted">具備充裕垂直空間呈現多區段內容。</text>
+</svg>

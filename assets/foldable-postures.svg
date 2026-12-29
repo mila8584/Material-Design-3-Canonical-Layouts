@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="fold-title fold-desc">
+  <title id="fold-title">Material Design 3 Foldable Postures and Hinge Alignment</title>
+  <desc id="fold-desc">Comparison of Book Posture (vertical hinge dividing side-by-side panes) and Tabletop Posture (horizontal hinge dividing upper focus pane from lower supporting controls), showing hinge and cutout avoidance.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: "Google Sans", Roboto, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+      .font-mono { font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #1D1B20; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #49454F; }
+      .card-title { font-size: 15px; font-weight: 700; fill: #1D1B20; }
+      .label { font-size: 11.5px; font-weight: 600; fill: #1D1B20; }
+      .muted { font-size: 11px; font-weight: 400; fill: #49454F; }
+      .badge { font-size: 10.5px; font-weight: 700; }
+    </style>
+    <linearGradient id="hingeVert" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D0BCFF" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#6750A4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D0BCFF" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="hingeHoriz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2B8B5" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#7D5260" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F2B8B5" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="960" height="520" rx="20" fill="#F7F2FA"/>
+
+  <!-- Header -->
+  <text x="36" y="42" class="font-sans title">摺疊機轉軸避讓 × 雙姿態適配（Foldable Hinges &amp; Postures）</text>
+  <text x="36" y="64" class="font-sans subtitle">將實體轉軸（Fold / Hinge）視為天然的窗格分隔界線，讓互動按鈕、輸入框與焦點內容絕不橫跨摺痕</text>
+
+  <!-- ==================== LEFT CARD: BOOK POSTURE ==================== -->
+  <rect x="36" y="88" width="434" height="332" rx="18" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="56" y="106" width="108" height="22" rx="11" fill="#EADDFF"/>
+  <text x="110" y="121" text-anchor="middle" class="font-sans badge" fill="#21005D">垂直轉軸 Vertical</text>
+  <text x="176" y="122" class="font-sans card-title">Book Posture（書本姿態）</text>
+  <text x="56" y="146" class="font-sans muted">天然對應左右雙窗格：List-Detail 或主畫面＋側邊輔助面板</text>
+
+  <!-- Foldable Device Wireframe (Book) -->
+  <rect x="76" y="164" width="354" height="168" rx="18" fill="#1D1B20"/>
+  <rect x="84" y="172" width="338" height="152" rx="12" fill="#F3EDF7"/>
+  <!-- Left Half Display (List Pane) -->
+  <rect x="92" y="180" width="146" height="136" rx="8" fill="#FFFFFF" stroke="#6750A4" stroke-opacity="0.5"/>
+  <text x="104" y="200" class="font-sans label" style="fill:#6750A4">左半螢幕：List Pane</text>
+  <rect x="104" y="210" width="122" height="24" rx="6" fill="#EADDFF"/>
+  <rect x="104" y="240" width="122" height="22" rx="6" fill="#F3EDF7"/>
+  <rect x="104" y="268" width="122" height="22" rx="6" fill="#F3EDF7"/>
+  <!-- Vertical Hinge Zone -->
+  <rect x="242" y="172" width="22" height="152" fill="url(#hingeVert)"/>
+  <line x1="253" y1="172" x2="253" y2="324" stroke="#6750A4" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="229" y="238" width="48" height="20" rx="10" fill="#6750A4"/>
+  <text x="253" y="252" text-anchor="middle" class="font-sans" style="font-size:9.5px;font-weight:700;fill:#FFFFFF">Hinge</text>
+  <!-- Right Half Display (Detail Pane) -->
+  <rect x="268" y="180" width="146" height="136" rx="8" fill="#FFFFFF" stroke="#0B57D0" stroke-opacity="0.5"/>
+  <text x="280" y="200" class="font-sans label" style="fill:#0B57D0">右半螢幕：Detail Pane</text>
+  <rect x="280" y="212" width="122" height="44" rx="6" fill="#EDF2FA"/>
+  <rect x="280" y="264" width="112" height="7" rx="3.5" fill="#49454F" opacity="0.45"/>
+  <rect x="280" y="278" width="96" height="7" rx="3.5" fill="#49454F" opacity="0.35"/>
+  <rect x="280" y="292" width="60" height="16" rx="8" fill="#0B57D0"/>
+  <text x="310" y="303" text-anchor="middle" class="font-sans" style="font-size:9px;font-weight:600;fill:#FFFFFF">安全區操作</text>
+
+  <!-- Notes -->
+  <text x="56" y="358" class="font-sans label">適配要點</text>
+  <text x="56" y="378" class="font-sans muted">• 將 Spacer 中心對齊垂直轉軸邊界，左右兩欄各自完整顯示</text>
+  <text x="56" y="396" class="font-sans muted">• 避免按鈕、對話框或卡片橫跨中線造成觸控與閱讀斷裂</text>
+
+  <!-- ==================== RIGHT CARD: TABLETOP POSTURE ==================== -->
+  <rect x="490" y="88" width="434" height="332" rx="18" fill="#FFFFFF" stroke="#CAC4D0"/>
+  <rect x="510" y="106" width="116" height="22" rx="11" fill="#FFD8E4"/>
+  <text x="568" y="121" text-anchor="middle" class="font-sans badge" fill="#31111D">水平轉軸 Horizontal</text>
+  <text x="638" y="122" class="font-sans card-title">Tabletop Posture（桌面姿態）</text>
+  <text x="510" y="146" class="font-sans muted">天然對應上下分割：上半主視野（Focus）＋下半控制／輔助區</text>
+
+  <!-- Foldable Device Wireframe (Tabletop) -->
+  <rect x="556" y="164" width="302" height="168" rx="18" fill="#1D1B20"/>
+  <rect x="564" y="172" width="286" height="152" rx="12" fill="#F3EDF7"/>
+  <!-- Upper Display (Focus / Media / Canvas) -->
+  <rect x="572" y="178" width="270" height="60" rx="8" fill="#FFFFFF" stroke="#0B57D0" stroke-opacity="0.5"/>
+  <rect x="584" y="186" width="88" height="44" rx="6" fill="#D3E3FD"/>
+  <polygon points="622,200 622,216 636,208" fill="#0B57D0"/>
+  <text x="684" y="202" class="font-sans label" style="fill:#0B57D0">上半螢幕：Focus Pane</text>
+  <text x="684" y="220" class="font-sans muted">影音畫面、簡報或主要畫布</text>
+  <!-- Horizontal Hinge Zone -->
+  <rect x="564" y="241" width="286" height="18" fill="url(#hingeHoriz)"/>
+  <line x1="564" y1="250" x2="850" y2="250" stroke="#7D5260" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="668" y="241" width="78" height="18" rx="9" fill="#7D5260"/>
+  <text x="707" y="253" text-anchor="middle" class="font-sans" style="font-size:9.5px;font-weight:700;fill:#FFFFFF">Fold / Hinge</text>
+  <!-- Lower Display (Supporting Controls / Queue) -->
+  <rect x="572" y="262" width="270" height="56" rx="8" fill="#FFFFFF" stroke="#7D5260" stroke-opacity="0.5"/>
+  <text x="584" y="280" class="font-sans label" style="fill:#7D5260">下半螢幕：Supporting Controls / Queue</text>
+  <rect x="584" y="290" width="64" height="18" rx="9" fill="#FFD8E4"/>
+  <text x="616" y="302" text-anchor="middle" class="font-sans" style="font-size:9px;font-weight:600;fill:#31111D">播放控制</text>
+  <rect x="656" y="290" width="82" height="18" rx="9" fill="#F3EDF7"/>
+  <text x="697" y="302" text-anchor="middle" class="font-sans" style="font-size:9px;font-weight:600;fill:#49454F">待播清單</text>
+  <rect x="746" y="290" width="82" height="18" rx="9" fill="#F3EDF7"/>
+  <text x="787" y="302" text-anchor="middle" class="font-sans" style="font-size:9px;font-weight:600;fill:#49454F">即時留言</text>
+
+  <!-- Notes -->
+  <text x="510" y="358" class="font-sans label">適配要點</text>
+  <text x="510" y="378" class="font-sans muted">• 上半屏專注視覺觀看，下半屏放觸控操作、時間軸或工具列</text>
+  <text x="510" y="396" class="font-sans muted">• 搭配 Jetpack Compose 自動讀取 WindowPosture 與轉軸邊界</text>
+
+  <!-- ==================== BOTTOM BAR: API & SAFETY ==================== -->
+  <rect x="36" y="438" width="888" height="62" rx="14" fill="#FFFFFF" stroke="#6750A4" stroke-opacity="0.35"/>
+  <rect x="52" y="456" width="144" height="26" rx="13" fill="#6750A4"/>
+  <text x="124" y="473" text-anchor="middle" class="font-sans badge" fill="#FFFFFF">Compose 自動偵測機制</text>
+  <text x="212" y="465" class="font-mono" style="font-size:11.5px;font-weight:700;fill:#21005D">calculatePaneScaffoldDirective(currentWindowAdaptiveInfo())</text>
+  <text x="212" y="485" class="font-sans muted">自動依視窗尺寸與 FoldingFeature 計算窗格數量、轉軸避讓偏移與安全間距，不需硬編碼特定摺疊機型號。</text>
+</svg>
