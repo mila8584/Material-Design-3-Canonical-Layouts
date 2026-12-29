@@ -1,4 +1,4 @@
-# m3-canonical-layouts
+# Material Design 3 — Canonical Layouts
 
 [繁體中文](#繁體中文) | [English](#english)
 
@@ -99,7 +99,7 @@ m3-canonical-layouts/
 
 #### 使用 Skills CLI
 ```bash
-npx skills add mila8584/m3-canonical-layouts
+npx skills add mila8584/Material-Design-3-Canonical-Layouts
 ```
 
 #### 手動安裝
@@ -132,7 +132,7 @@ An **unofficial, independent** AI Agent Skill distilling [Google's Material Desi
 ### Installation
 
 ```bash
-npx skills add mila8584/m3-canonical-layouts
+npx skills add mila8584/Material-Design-3-Canonical-Layouts
 ```
 
 Or copy `SKILL.md` and `references/` manually into:
